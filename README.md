@@ -9,3 +9,4 @@ data.csv  — основная таблица с исходными данным
 Выполнено 60 %
 ## История версий данных 
 v1.0, v1.1, v2.0
+https://github.com/users/Blinski20/projects/1/views/1?template_dialog_tab=featured&layout_template=board
